@@ -2,4 +2,4 @@ Welcome to the WakameWatcher wiki!
 
 This page comprehensively describes features, application architecture and usage.
 
-Getting started[]
+https://github.com/nktener0902/WakameWatcher/wiki/Getting-started[Getting started]
