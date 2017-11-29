@@ -1,0 +1,5 @@
+Welcome to the WakameWatcher wiki!
+
+This page comprehensively describes features, application architecture and usage.
+
+Getting started[]
