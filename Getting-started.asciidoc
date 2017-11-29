@@ -1,0 +1,3 @@
+= Getting started
+
+This page describes usage to briefly experience WakameWatcher.
